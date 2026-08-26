@@ -1,5 +1,6 @@
 #!/bin/bash
 
+echo "Hello"
 directory=$1
 if [ -d "$directory" ]
 then
